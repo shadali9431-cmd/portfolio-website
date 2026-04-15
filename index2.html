@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #0f172a;
+      color: white;
+    }
+
+    header {
+      text-align: center;
+      padding: 50px;
+      background: #1e293b;
+    }
+
+    header h1 {
+      font-size: 40px;
+      margin: 10px 0;
+    }
+
+    header p {
+      color: #94a3b8;
+    }
+
+    section {
+      padding: 40px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h2 {
+      border-bottom: 2px solid #38bdf8;
+      display: inline-block;
+      margin-bottom: 20px;
+    }
+
+    .skills span {
+      display: inline-block;
+      background: #38bdf8;
+      color: black;
+      padding: 8px 12px;
+      margin: 5px;
+      border-radius: 5px;
+    }
+
+    .projects div {
+      background: #1e293b;
+      padding: 15px;
+      margin: 10px 0;
+      border-radius: 8px;
+    }
+
+    .contact input, .contact textarea {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 5px;
+    }
+
+    button {
+      background: #38bdf8;
+      border: none;
+      padding: 10px 20px;
+      cursor: pointer;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: #1e293b;
+      margin-top: 20px;
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Shad Ali</h1>
+  <p>I build modern websites and solve coding problems efficiently.</p>
+</header>
+
+<section>
+  <h2>About Me</h2>
+  <p>
+    I am a Computer Science student skilled in Web Development, C++ and Python.
+    I build responsive websites and solve programming problems.
+  </p>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>HTML</span>
+    <span>CSS</span>
+    <span>JavaScript</span>
+    <span>C++</span>
+    <span>Python</span>
+  </div>
+</section>
+
+<section>
+  <h2>Projects</h2>
+  <div class="projects">
+    <div>
+      <h3>Portfolio Website</h3>
+      <p>Personal responsive website</p>
+    </div>
+
+    <div>
+      <h3>Calculator</h3>
+      <p>Built using JavaScript</p>
+    </div>
+
+    <div>
+      <h3>Student Management System</h3>
+      <p>Developed in C++</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Contact Me</h2>
+  <div class="contact">
+    <input type="text" placeholder="Your Name">
+    <input type="email" placeholder="Your Email">
+    <textarea placeholder="Your Message"></textarea>
+    <button onclick="sendMsg()">Send</button>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Shad Ali </p>
+</footer>
+
+<script>
+  function sendMsg() {
+    alert("Message sent successfully!");
+  }
+</script>
+
+</body>
+</html>
